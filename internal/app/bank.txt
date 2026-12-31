@@ -1,0 +1,918 @@
+# Built-in question bank. Written for this project; none of these is a question of a real employer.
+# @key kind competency level language seconds tags
+
+@b-conflict behavioural teamwork any en 120 teamwork
+q Tell me about a disagreement with a colleague and how you settled it.
+p the other person's view = they wanted|she wanted|he wanted|they thought|she thought|he thought|their view|her view|his view|preferred|disagree|argued
+p a calm talk = talked|spoke|sat down|asked|listen|meeting|explained|call
+p what you agreed = agreed|compromise|decided|solution|settled|both
+f How do you two work together today?
+t Speak about the subject of the disagreement, not about the character of the person.
+@b-deadline behavioural organisation any en 120 planning
+q Tell me about a time when you were close to missing a deadline.
+p what was at risk = deadline|late|behind|due|risk|short of time|delay
+p how you set priorities = priorit|first|split|list|cut|moved|plan|focus
+p telling others early = told|informed|called|wrote to|warned|update|let them know|asked for
+f What would you do earlier next time?
+t Say what you left out in order to finish the rest.
+@b-mistake behavioural ownership any en 120 ownership
+q Describe a mistake you made at work and what you did next.
+p owning it = my mistake|i forgot|i missed|my fault|i made|i sent|i had not|i did not|i overlooked
+p repairing it = fixed|corrected|called|apolog|replaced|repaired|restored|sent a new
+p a change afterwards = since then|checklist|now i|from then|always check|second pair|learned|learnt|new rule
+f How do you make sure it does not happen again?
+t Choose a real mistake with a small effect. A hidden boast does not work.
+@b-proud behavioural results any en 120 results
+q Which piece of work are you most proud of, and why?
+p the starting point = before|there was no|problem|used to|was slow|when i|at first
+p your part = i built|i led|i wrote|i organ|i set up|i designed|i planned|i made|my part|i taught
+p why it mattered = because|helped|saved|customers|people|used by|still use|proud
+f Who noticed the change first?
+t Take something that others still use today.
+@b-pressure behavioural resilience any en 120 pressure
+q Tell me about a very busy day and how you got through it.
+p what made it hard = queue|staff|sick|calls|orders|busy|short|same time|full
+p the order of your steps = first|then|priorit|list|before|after that|one by one
+p how the day ended = in the end|by the evening|closed|finished|all of|nobody|every
+f What did you leave for the next day?
+t Name the number of customers, calls or orders.
+@b-learn behavioural learning any en 120 learning
+q Tell me about something you had to learn quickly.
+p why it was needed = needed|had to|new system|nobody|because|customer|changed
+p how you learned = course|read|practis|practic|asked|watched|tried|built|documentation|colleague
+p using it = used|after|days|week|able|showed|taught|working
+f What was the hardest part to understand?
+t Say how many days it took and what you could do at the end.
+@b-lead behavioural leadership mid en 150 leadership,management
+q Tell me about a time when you led people who did not report to you.
+p a shared goal = goal|aim|together|everyone|agreed|target|plan
+p winning people over = asked|listen|explained|offered|helped|one by one|spoke|convinc
+p the outcome = finished|result|launched|on time|since|in the end|delivered
+f Who was the most difficult person to win over?
+t Explain why somebody followed you although they did not have to.
+@b-feedback behavioural learning any en 120 feedback
+q Tell me about criticism that was hard to hear and what you did with it.
+p what was said = told me|said that|feedback|review|criticis|criticiz|pointed out
+p your first reaction = first|felt|surpris|listened|asked for|took a day|thank
+p what you changed = changed|since|now i|started to|practis|practic|stopped|improved
+f Who can confirm that you changed?
+t Repeat the criticism in the words of the other person.
+@b-customer behavioural service any en 120 customer-service,sales,retail
+q Tell me about an unhappy customer and what you did.
+p what went wrong = wrong|late|broken|missing|angry|upset|complain|waited|twice
+p listening first = listen|let him|let her|let them|apolog|sorry|asked|heard
+p the solution = refund|replac|sent|offered|solved|fixed|free|same day|called back
+f What did you do so that it did not happen again?
+t Say how long it took from the complaint to the solution.
+@b-idea behavioural initiative any en 120 initiative
+q Tell me about an improvement that was your own idea.
+p what bothered you = took|slow|every time|mistakes|twice|by hand|problem|wast
+p trying it small = tried|test|one week|showed|small|asked|pilot|first
+p the effect = saved|instead of|less|fewer|now|minutes|hours|still
+f What did it cost to try?
+t Compare before and after with one number.
+@b-priorities behavioural organisation any en 120 planning
+q Tell me about a time when two people wanted different things from you at once.
+p both requests = both|two|one wanted|the other|at the same time|also
+p how you decided = urgent|important|deadline|asked|impact|customer|priorit|because
+p telling both of them = told|explained|let them|agreed|wrote|promised|informed
+f What happened to the request that had to wait?
+t Say what question you asked in order to decide.
+@b-change behavioural adaptability any en 120 change
+q Tell me about a plan that changed at short notice.
+p what changed = changed|cancel|suddenly|instead|new|moved|the day before|short notice
+p what you did first = first|called|checked|asked|list|wrote|decided
+p the result = in the end|worked|on time|still|finished|result|only
+f What did you keep from the first plan?
+t Keep the surprise short and the reaction long.
+@b-team behavioural teamwork any en 120 teamwork
+q Tell me about a team you enjoyed and what you added to it.
+p the team = team|people|of us|colleagues|group|class
+p your part = i was the|my part|i took|i looked after|i wrote|i organ|i helped|responsible
+p how you worked together = every|meeting|shared|helped each|asked|together|board|daily
+f What would that team say about you?
+t One habit of the team says more than three adjectives.
+@b-fail behavioural resilience mid en 120 ownership
+q Tell me about a goal you did not reach.
+p the goal = goal|target|wanted|plan|aim|hoped
+p why it failed = because|too late|underestimat|did not|not enough|wrong|missed
+p what you took from it = learned|learnt|next time|since|now i|would|different
+f Did you try it again?
+t Give the reason that you could have changed yourself.
+@b-data behavioural analysis mid en 120 data,analysis
+q Tell me about a decision you made with the help of numbers.
+p the question = question|wanted to know|whether|decide|should we|why
+p the numbers you used = data|report|spreadsheet|numbers|survey|counted|compared|sales|figures
+p the decision = decided|so we|stopped|changed|moved|chose|result
+f What did the numbers not tell you?
+t Say where the numbers came from.
+@b-ethics behavioural integrity any en 120 integrity
+q Tell me about a time when somebody asked you to do something you thought was wrong.
+p what was asked = asked me|wanted me|told me to|suggested|expected
+p how you answered = said no|refus|explained|told|policy|rule|instead|offered
+p what followed = in the end|accepted|agreed|manager|reported|later|result
+f What would you have done if they had insisted?
+t Leave out the names. Explain the rule that mattered to you.
+
+@h-intro hr motivation any en 90 opening
+q Please introduce yourself in a way that fits this job.
+p what you do now = i am|i work|currently|at the moment|i have been|i studied|i just finished
+p relevant experience = years|experience|worked|project|internship|before that|previous
+p why you are here = looking for|want to|interested|this role|this job|this position|next step
+f Which part of that is most useful for this job?
+t Now, before, next: three parts, one minute and a half.
+@h-why hr motivation any en 90 motivation
+q Why do you want this job?
+p something about the work = work|role|team|customers|product|tasks|day|project
+p what you bring = experience|i can|i have|skill|worked|know|good at
+p where it leads = learn|grow|next|long term|years|develop|improve
+f What would make you leave after six months?
+t Take one sentence from the job post and say what it means to you.
+@h-strength hr self-knowledge any en 90 strengths
+q What are you good at, and where did it last help?
+p one named strength = good at|strength|strong|able to|i can|known for
+p a recent example = last|recent|when|for example|once|project|week|month
+p the use for others = helped|saved|team|customer|so that|because|result
+f What would a colleague name first?
+t One strength with proof beats a list of five.
+@h-weak hr self-knowledge any en 90 weaknesses
+q What do you find difficult at work?
+p a real difficulty = difficult|hard|struggle|not good|slow|find it|weak|tend to
+p what you do about it = so i|now i|practis|practic|ask|course|list|remind|started
+p how it goes today = better|still|since|today|improv|now
+f When did it last cause a problem?
+t Name something real that does not rule you out for this job.
+@h-leave hr motivation any en 90 motivation
+q Why are you leaving your current position, or why did you leave the last one?
+p a plain reason = because|contract|closed|moved|ended|no longer|grow|family|limited
+p something good about it = learned|learnt|grateful|good|enjoyed|liked|thankful
+p what you look for = looking for|want|next|hope|would like|here
+f What would your last manager say about you?
+t Stay fair. Two sentences are enough.
+@h-pay hr practical any en 60 salary
+q What salary do you expect?
+p a range or a figure = between|range|around|about|per month|a year|per hour|thousand|figure|gross
+p what it is based on = based on|market|experience|current|similar|because|tasks|research
+p openness = open|flexib|discuss|depends|package|negoti|total
+f What matters to you besides the salary?
+t Look up the usual range first and say where it comes from.
+@h-five hr motivation any en 90 motivation
+q What would you like to be doing in a few years?
+p a direction = like to|want to|lead|specialis|specializ|become|responsib|expert
+p the link to this job = this role|here|this job|first|learn|start|team
+p a next step = course|certificate|experience|practice|learn|training|first
+f What do you do this year to get there?
+t Talk about work you want to do, not about titles.
+@h-us hr preparation any en 90 preparation
+q What do you know about our organisation, and what would you like to ask us?
+p something you looked up = read|website|saw|heard|know that|you offer|you work|your
+p why it interests you = interest|like|because|important|fits|matters
+p a question = ?|how do|what does|i would like to know|could you|would like to ask
+f What did you not find on our website?
+t Prepare two questions that the website does not answer.
+@h-start hr practical any en 60 practical
+q When could you start, and is there anything we should plan around?
+p a date or period = notice|week|month|immediately|from|january|february|march|april|may_|june|july|august|september|october|november|december
+p limits in plain words = holiday|exam|weekend|evening|family|no other|nothing|only|except
+p flexibility = could|flexib|possible|if needed|happy to|can
+t Give the date first.
+@h-gap hr history any en 90 history
+q Can you walk me through a gap or a change of direction in your CV?
+p what happened = because|was|family|ill|studied|travel|laid off|closed|changed
+p what you did in the time = course|learned|learnt|volunteer|practis|practic|project|care|worked
+p why you are ready = now|ready|since|back|looking forward|today|finished
+f What did you miss most during that time?
+t Give the fact, one useful thing you did, and move on.
+@h-week hr organisation any en 90 planning
+q How do you plan your week?
+p a method = list|calendar|board|monday|plan|block|priorit|notebook
+p dealing with surprises = urgent|unexpected|buffer|change|move|leave|interrupt
+p checking the result = friday|review|end of|done|check|look back
+f What do you do when the list is too long?
+t Describe last week as an example.
+@h-manager hr teamwork any en 90 teamwork
+q What do you need from a manager to do good work?
+p one or two needs = clear|feedback|trust|goal|time|support|honest|information
+p what you give back = i tell|i give|in return|i keep|i report|update|i ask
+p an example = my last|once|for example|manager|when|every week
+t Say what you do yourself when you do not get it.
+
+@t-api technical web mid en 150 api,backend,http,go,python,javascript,java
+q How would you design an API endpoint that creates an order and may be called twice by accident?
+p recognising the repeat = idempot|request id|unique key|same key|duplicate|token
+p storing it safely = unique|transaction|constraint|database|insert|lock
+p the answer to the second call = same response|return the|existing|200|409|again
+f What happens if the server stops between the two writes?
+t Start with the failure: the client got no answer and sends the request again.
+@t-slow technical databases mid en 150 sql,database,postgresql,mysql,backend
+q A page became slow because of a database query. How do you find the cause?
+p measuring first = explain|measure|slow query|log|profil|plan|time
+p indexes = index|full scan|sequential|seq scan
+p amount of data = limit|rows|join|n+1|loop|page|columns|fetch
+p checking the fix = compare|again|test|before and after|monitor
+f When does an index make things worse?
+t Name the tool you would open first.
+@t-index technical databases junior en 120 sql,database,postgresql,mysql
+q What does a database index do, and what does it cost?
+p faster lookups = faster|find|look up|lookup|search|without reading|b-tree|tree|sorted
+p slower writes = write|insert|update|slower
+p more space = space|disk|memory|storage|size
+f Would you index a column with only two values?
+t Compare it with the index of a book, then name the price.
+@t-test technical quality any en 120 testing,software,go,python,java,javascript
+q How do you decide what to test in a piece of software?
+p risk = risk|important|money|break|critical|often|core
+p different levels = unit|integration|end to end|manual|browser|level
+p edge cases = edge|empty|zero|limit|invalid|error|wrong
+f Which test did you delete, and why?
+t Talk about one real function and three cases.
+@t-debug technical problem-solving any en 150 debugging,software,support
+q A user reports an error that you cannot reproduce. What do you do?
+p collecting facts = log|when|version|browser|steps|screenshot|ask|details|time
+p narrowing it down = reproduc|same data|copy|compare|narrow|half|isolat|environment
+p keeping the user informed = tell|inform|update|answer|workaround|let the user|reply
+f What do you add to the program so that it is easier next time?
+t Say what you ask the user before you open the code.
+@t-git technical tools junior en 120 git,software
+q Explain how you use Git when several people work on the same project.
+p branches = branch|feature|main
+p review = review|pull request|merge request|colleague|approve
+p conflicts = conflict|merge|rebase|pull
+p small commits = commit|small|message|history
+f What do you do after you pushed a wrong commit?
+t Describe the way of one change from your computer to the main branch.
+@t-cache technical web senior en 150 cache,redis,backend,architecture
+q When would you add a cache, and what can go wrong with it?
+p a measured reason = measure|slow|often|repeated|load|expensive|read
+p old data = stale|old data|expire|ttl|invalidat|outdated
+p what happens when it is empty = miss|empty|restart|stampede|fall back|cold
+f How do you know that the cache helps?
+t Say first what you would try before a cache.
+@t-security technical security mid en 150 security,web,backend
+q How do you protect a web form against attacks?
+p input = validat|escape|sanitis|sanitiz|input|length
+p injection = injection|prepared|parameter|sql
+p cross-site attacks = xss|csrf|cross|token|cookie|header
+p limits = rate|limit|captcha|login|permission|authoris|authoriz
+f Which of these would you check first in a system you do not know?
+t Take one attack and follow it from the browser to the database.
+@t-react technical web junior en 120 react,javascript,frontend,typescript
+q How do you decide where the state of a web page should live?
+p close to where it is used = close|local|component|where it is used|near
+p shared state = shared|parent|lift|context|store|props
+p the address or the server = url|address|server|query|database|reload
+f What should still be there after a reload?
+t Use a search form with a result list as your example.
+@t-access technical web any en 120 accessibility,frontend,html,css,design
+q How do you check that a page works for people who do not use a mouse?
+p the keyboard = keyboard|tab|focus|enter
+p names for controls = label|alt|name|heading|button|semantic|html
+p contrast or size = contrast|colour|color|zoom|size|read
+p a real test = screen reader|test|try|tool|audit
+f What is the most common fault you find?
+t Describe what you do in the first two minutes.
+@t-linux technical systems junior en 120 linux,server,devops,docker
+q A server does not answer. What do you check, and in which order?
+p the network = ping|network|dns|port|firewall|reach|curl
+p the service = service|process|running|restart|systemctl|container
+p disk and memory = disk|memory|full|cpu|load|space
+p logs = log|journal|error|message
+f When do you restart without knowing the cause?
+t Go from outside to inside and say why.
+@t-deploy technical systems mid en 150 devops,docker,ci,kubernetes,cloud,aws
+q How do you bring a change into production with little risk?
+p automatic checks = test|ci_|pipeline|build|automatic
+p small steps = small|gradual|canary|staging|flag|one server|step
+p a way back = roll back|rollback|revert|backup|previous version|undo
+p watching it = monitor|log|alert|metric|watch
+f How do you handle a change of the database schema?
+t Tell it as the story of your last release.
+@t-python technical programming junior en 120 python,data
+q What is the difference between a list, a tuple and a dictionary in Python, and when do you use each?
+p list = list|change|mutable|order|append
+p tuple = tuple|fixed|immutable|cannot change
+p dictionary = dictionar|dict|key|value|look up
+f What can you not use as a dictionary key?
+t Give one use from daily work for each.
+@t-go technical programming mid en 150 go,golang,backend
+q How do goroutines and channels work together, and what do you watch out for?
+p goroutines = goroutine|lightweight|concurren|go keyword
+p channels = channel|send|receive|buffer|close
+p leaks and races = leak|race|deadlock|block|context|cancel|mutex
+f How do you stop a goroutine that is waiting?
+t Use a worker that reads jobs from a channel.
+@t-dataquality technical data any en 150 data,analysis,excel,sql,reporting
+q You get a table with sales numbers that do not add up. How do you proceed?
+p checking the source = source|where|export|ask|who|period|date
+p common faults = duplicate|missing|empty|format|currency|decimal|type|twice
+p comparing totals = total|sum|compare|sample|recalculat|check
+p writing it down = note|document|report|tell|write
+f When do you stop searching for the difference?
+t Say which three checks take you less than five minutes.
+@t-chart technical data any en 120 data,analysis,reporting,excel
+q How do you choose the right chart for a report?
+p the question first = question|message|want to show|reader|audience|decide
+p fitting forms = line|bar|table|time|compare|scatter|share
+p leaving things out = simple|colour|color|label|few|clutter|remove
+f When is a plain table better?
+t Choose one example and explain why another chart would mislead.
+@t-books technical accounting any en 150 accounting,bookkeeping,finance
+q At the end of the month the bank balance and the books do not match. What do you do?
+p comparing entries = compare|reconcil|statement|entry|line by line|match
+p timing differences = timing|not yet|outstanding|cheque|check in|next month|pending|transit
+p typical mistakes = twice|missing|fee|digit|swap|wrong|duplicate|typing
+p correction = correct|adjust|document|journal|approve|receipt
+f Whom do you inform, and from which amount?
+t Name the quick checks first: the difference itself often tells you the cause.
+@t-invoice technical accounting any en 120 accounting,bookkeeping,finance,office
+q How do you check an incoming invoice before it is paid?
+p order and delivery = order|deliver|received|goods|quantity
+p formal details = number|date|address|tax|vat|name
+p sums = sum|total|price|calculat|discount
+p approval = approv|sign|manager|four eyes|second
+f How do you notice an invoice that comes twice?
+t Mention changed bank details: this is a common fraud.
+@t-sell technical sales any en 150 sales,customer-service,retail
+q How do you prepare a first talk with a possible customer?
+p learning about them = research|website|industry|look up|who|company|read
+p a goal for the talk = goal|aim|want to|next step|appointment|find out
+p questions = question|ask|need|problem|listen
+p what follows = follow|summary|email|offer|note|date
+f What do you do when they ask for the price at once?
+t Name two questions that you always ask.
+@t-support technical support any en 120 customer-service,support,call-center
+q A caller is angry and talks very fast. How do you lead the call?
+p letting them speak = listen|let them|calm|finish|interrupt
+p repeating the problem = repeat|summar|understood|in my own words|confirm
+p a clear next step = next step|i will|call back|solution|ticket|by when|promise
+f What do you do when you cannot solve it yourself?
+t Say the actual words you would use.
+@t-nurse technical care any en 150 nursing,care,health
+q How do you hand over a patient at the end of your shift?
+p who and why = name|diagnos|reason|admitted|patient
+p what happened = changed|today|medic|pain|vital|temperature|pressure
+p what is open = open|next|due|to do|watch|results|doctor
+p checking understanding = repeat|question|written|record|chart|confirm
+f What do you do if something was forgotten?
+t Use one fixed order and say it aloud. Do not use details of real patients.
+@t-hygiene technical care junior en 120 nursing,care,health
+q When do you clean your hands during your work, and why do you not rely on gloves?
+p before contact = before|touch
+p after contact = after|fluid|surrounding|bed
+p limits of gloves = glove|hole|tear|change|surface|not replace
+f What do you say to a colleague who forgets?
+t Follow one patient visit from the door to the door.
+@t-class technical teaching any en 150 teaching,school,training
+q How do you plan a lesson for a group with very different levels?
+p a clear aim = aim|goal|objective|at the end|able to
+p different tasks = different|level|choice|extra|easier|group|harder
+p checking progress = check|question|quiz|exit|look|feedback|show
+f What do you do when half of the group is finished early?
+t Take a real topic and give the times in minutes.
+@t-project technical management mid en 150 management,project-management
+q A project is two weeks behind. What do you do in the first two days?
+p the real state = state|open|list|ask|remaining|estimate|done
+p cutting or moving = cut|scope|later|priorit|move|leave out|must
+p telling people = client|tell|inform|stakeholder|sponsor|honest|meeting
+p a new plan = new plan|date|milestone|daily|check|track
+f Why do more people often not help?
+t Separate the facts from the plan.
+@t-kitchen technical hospitality any en 120 hospitality,restaurant,kitchen
+q How do you keep food safe during a busy service?
+p temperatures = temperature|cold|hot|fridge|degree|cool
+p raw and cooked = raw|separate|board|cooked|cross
+p labels and dates = label|date|first in|expire|write
+p clean hands and tools = clean|wash|hand|tool|surface
+f A delivery arrives too warm. What do you do?
+t Walk through the kitchen in your mind and name the checks in order.
+@t-admin technical office any en 120 office,administration,excel
+q Three managers need the same meeting room and you have to sort it out. How do you go about it?
+p facts first = how many|when|how long|who|which|purpose
+p options = other room|move|online|shorter|swap|alternative|time
+p clear answer = confirm|write|tell|calendar|invite|email
+f How do you avoid it next month?
+t Show that you ask before you decide.
+
+@v-why visa purpose any en 90 study,visa
+q Why do you want to study in this country?
+p the programme = program|course|degree|module|professor|university|research
+p a reason for the place = because|quality|practical|lab|industry|language|there is no|specialis|specializ
+p what you do afterwards = after|return|career|job|plan|back home|use
+f Did you look at the same programme at home?
+t Name the programme with its exact title and one module.
+@v-pay visa funding any en 90 visa,funding
+q Who pays for your stay, and how?
+p the source = father|mother|parents|sponsor|scholarship|savings|loan|family|i will pay|bank
+p what that person does = works|business|salary|income|company|job|retired|earn
+p the amounts = tuition|per year|per month|living|fee|total|cost
+f Where did the largest deposit in the account come from?
+t Know the numbers by heart. They must match your papers.
+@v-back visa plans any en 90 visa
+q What will you do when the programme ends?
+p a plan = plan|job|work|position|start|continue|apply
+p ties at home = home|family|parents|property|company|country|return|back
+p use of the degree = degree|skills|field|experience|industry|knowledge
+f Do you have relatives in the country you are going to?
+t Give a sector and the kind of employer instead of a dream.
+@v-choice visa purpose any en 90 study,visa
+q Why this university and not another one?
+p something specific = module|lab|project|professor|small|ranking|placement|course|research
+p comparing = compared|other|also applied|instead|because|than
+p fit with your background = my degree|studied|background|experience|worked|thesis
+f Which other places did you apply to?
+t Leave out sentences that fit every university.
+@v-live visa practical any en 60 visa
+q Where will you live, and what will your daily life cost?
+p housing = dormitory|room|flat|apartment|hostel|shared|campus|host
+p the cost = per month|rent|food|transport|about|cost|budget
+p how you found out = website|student|asked|friend|office|read|offer
+f What would you do if the room is no longer available?
+t A table with four numbers on paper helps you to remember.
+@v-job visa rules any en 60 visa
+q Do you plan to work during your studies?
+p knowing the rules = allowed|hours|permit|limit|rule|week|visa
+p studies come first = first|focus|studies|main|only if|grades
+p money does not depend on it = already|sponsor|paid|not depend|covered|enough
+t Look up the current rule on the official website before the interview.
+@v-scholar visa merit any en 120 scholarship,study
+q Why should this scholarship go to you?
+p results = grade|average|award|project|result|top|won|published
+p a contribution = community|help|volunteer|teach|society|others|country
+p what it makes possible = would allow|without|able to|enable|focus|possible|research
+f What would you do without the scholarship?
+t Connect one achievement with the aim of the scholarship.
+@v-lead visa merit any en 120 scholarship,leadership
+q Tell us about something you did for your community.
+p the need = need|problem|no school|lack|because|children|people|did not have
+p what you did = i organ|i start|i taught|i raised|i collect|we|i set up|i helped
+p what remains = still|now|every|since|continue|people|result
+f Who does it now that you are leaving?
+t A small thing that still runs is stronger than a large event.
+@v-study visa study any en 120 scholarship,research,study
+q Describe your research idea or final project to somebody from another field.
+p the question = question|find out|whether|how|problem|why
+p the method = compare|measure|interview|data|test|model|collect|experiment
+p who needs it = help|use|farmers|patients|people|companies|better|because
+f What would prove you wrong?
+t Try it on a relative first. Avoid terms that need an explanation.
+@v-hist visa history any en 60 visa
+q Have you travelled before, or been refused a visa?
+p a clear yes or no = yes|no_|never|once|have not|i was
+p the facts = year|in 20|country|reason|visited|weeks|refus
+p what is different now = now|since|this time|changed|document|complete
+t Always tell the truth. A refusal is no reason for a new refusal, a false answer is.
+
+@l-place language description any en 90 speaking
+q Describe a place where you like to spend time. Say where it is, what you do there and why you like it.
+p where it is = near|in the|at the|street|river|town|city|village|behind|next to
+p what you do there = i go|i sit|i read|i meet|i walk|we|play|drink
+p why = because|like|love|quiet|reason|feel|enjoy
+f Has the place changed over the years?
+t Use the present tense for habits and the past tense for one visit.
+@l-person language description any en 90 speaking
+q Describe a person who taught you something useful.
+p who it is = teacher|mother|father|friend|uncle|aunt|neighbour|neighbor|colleague|coach|grand
+p what you learned = taught|learn|showed|how to|explained
+p how you use it today = today|still|now|every|use|when i
+f Would you be a good teacher yourself?
+t Tell one small scene with that person.
+@l-tech language opinion any en 120 speaking
+q Do phones help people to learn, or do they distract them?
+p a position = i think|in my opinion|i believe|both|depends|on the whole
+p a reason = because|since|for example|apps|messages|look up
+p the other side = however|on the other hand|but|although|some people
+f Should schools forbid them?
+t State your opinion, give a reason, name the other side, return to your opinion.
+@l-city language opinion any en 120 speaking
+q Is it better to live in a city or in the countryside?
+p a comparison = than|while|whereas|compared|more|less|better
+p reasons = because|jobs|air|quiet|expensive|doctor|school|transport
+p your own case = i live|i grew up|my family|i would|for me|my village|my city
+f How will this change in twenty years?
+t Compare the same point for both places, then the next point.
+@l-news language narration any en 90 speaking
+q Talk about something that surprised you recently.
+p when it happened = last|yesterday|week|month|ago|recent|day
+p what happened = was|saw|heard|found|told|came|happened
+p your reaction = surpris|felt|thought|could not believe|laughed|because
+f Whom did you tell first?
+t Keep the surprise for the middle of the story.
+@l-habit language opinion any en 90 speaking
+q Which habit would you like to change, and how could you do it?
+p the habit = habit|always|too much|late|every|often|usually
+p why it bothers you = because|time|health|tired|money|problem
+p a plan = could|will|going to|start|instead|try|would
+f What makes it so hard to change?
+t This is a good place for could, should and would.
+@l-food language process any en 90 speaking
+q Explain how to prepare a dish you know well.
+p the order of steps = first|then|next|after|finally|before
+p quantities or time = minutes|cup|spoon|grams|half|hour|little
+p a tip = make sure|careful|do not|important|otherwise|best
+f Who taught you this dish?
+t Linking words of time carry this answer.
+
+@s-intro hr motivation any es 90 apertura
+q Preséntese, por favor, pensando en este puesto.
+p qué hace ahora = soy|trabajo|actualmente|ahora|estudi
+p experiencia útil = experiencia|años|trabajé|proyecto|prácticas|antes
+p por qué está aquí = busco|quiero|interesa|este puesto|me gustaría
+f ¿Qué parte de su experiencia le sería más útil aquí?
+t Ahora, antes, después: tres partes en un minuto y medio.
+@s-why hr motivation any es 90 motivación
+q ¿Por qué le interesa este trabajo?
+p algo del trabajo = trabajo|equipo|client|tareas|empresa|producto
+p lo que aporta = experiencia|sé_|puedo|tengo|capaz
+p a dónde lleva = aprender|crecer|futuro|desarroll|mejorar
+f ¿Qué le haría dejarlo?
+t Tome una frase del anuncio y diga qué significa para usted.
+@s-strength hr self-knowledge any es 90 fortalezas
+q ¿Qué se le da bien y cuándo le ayudó por última vez?
+p una fortaleza = se me da|bueno|buena|fuerte|capaz|sé_
+p un ejemplo = ejemplo|cuando|una vez|último|última|mes|semana
+p utilidad = ayud|cliente|equipo|ahorr|gracias
+f ¿Qué diría un compañero?
+t Una fortaleza con una prueba vale más que cinco palabras.
+@s-weak hr self-knowledge any es 90 debilidades
+q ¿Qué le cuesta en el trabajo?
+p una dificultad real = cuesta|difícil|lento|lenta|problema|nervios
+p qué hace = por eso|ahora|lista|practic|pregunto|curso
+p cómo va hoy = mejor|todavía|desde|hoy
+f ¿Cuándo le causó un problema por última vez?
+t Diga algo real que no le descarte para este puesto.
+@s-client behavioural service any es 120 atención
+q Hábleme de un cliente descontento y de lo que hizo.
+p qué falló = tarde|roto|falt|enfadad|queja|error|esper
+p escuchar = escuch|disculp|pregunt|perdón
+p la solución = devol|cambi|ofrec|envi|solucion|mismo día
+f ¿Qué hizo para que no volviera a pasar?
+t Diga cuánto tiempo pasó hasta la solución.
+@s-team behavioural teamwork any es 120 equipo
+q Cuénteme un desacuerdo con un compañero y cómo lo resolvieron.
+p la otra opinión = quería|pensaba|prefería|opinaba|creía
+p hablar con calma = habl|escuch|reunión|pregunt|expliqué
+p el acuerdo = acord|decidimos|solución|al final|los dos
+f ¿Cómo trabajan juntos hoy?
+t Hable del tema, no del carácter de la persona.
+@s-time behavioural organisation any es 120 plazos
+q Cuénteme una ocasión en la que casi no llegó a un plazo.
+p el riesgo = plazo|tarde|retras|poco tiempo|faltaba
+p prioridades = primero|priori|lista|repart|dej
+p avisar = avis|llam|inform|escrib|pedí
+f ¿Qué haría antes la próxima vez?
+t Diga qué dejó fuera para terminar lo demás.
+@s-lugar language description any es 90 hablar
+q Describa un lugar donde le gusta pasar el tiempo y explique por qué.
+p dónde está = cerca|está en|calle|ciudad|pueblo|al lado
+p qué hace allí = voy|leo|paseo|quedo|como|juego
+p por qué = porque|me gusta|tranquil|siento|disfrut
+f ¿Ha cambiado con los años?
+t Use el presente para costumbres y el pasado para una visita.
+
+@n-intro hr motivation any bn 90 শুরু
+q এই চাকরির সঙ্গে মিলিয়ে নিজের পরিচয় দিন।
+p এখন কী করেন = আমি এখন|কাজ করি|পড়ি|পড়ছি|বর্তমানে|শেষ করেছি
+p কাজে লাগার মতো অভিজ্ঞতা = অভিজ্ঞতা|বছর|কাজ করেছি|আগে|প্রকল্প
+p কেন এসেছেন = চাই|আগ্রহ|এই পদ|এই চাকরি|শিখতে
+f এর মধ্যে কোন অভিজ্ঞতা এখানে সবচেয়ে কাজে লাগবে?
+t এখন, আগে, সামনে: তিন ভাগে দেড় মিনিট।
+@n-why hr motivation any bn 90 আগ্রহ
+q আপনি এই চাকরিটা কেন করতে চান?
+p কাজের কোনো দিক = কাজ|দল|গ্রাহক|দায়িত্ব|প্রতিষ্ঠান
+p আপনি কী দিতে পারেন = অভিজ্ঞতা|পারি|জানি|দক্ষ
+p সামনে কী চান = শিখ|এগো|ভবিষ্যত|উন্নতি
+f কী হলে আপনি এই চাকরি ছেড়ে দেবেন?
+t বিজ্ঞাপনের একটা বাক্য নিন, আর বলুন সেটা আপনার কাছে কী।
+@n-strength hr self-knowledge any bn 90 গুণ
+q আপনি কোন কাজটা ভালো পারেন? শেষ কবে সেটা কাজে লেগেছে?
+p একটা নির্দিষ্ট গুণ = ভালো পারি|পারি|দক্ষ|অভ্যাস
+p সাম্প্রতিক উদাহরণ = গত|একবার|যখন|সেদিন|মাসে
+p অন্যের উপকার = সাহায্য|গ্রাহক|দল|বাঁচ|সুবিধা
+f সহকর্মীরা আপনার কোন গুণের কথা আগে বলবেন?
+t পাঁচটা গুণের তালিকার চেয়ে প্রমাণসহ একটা গুণ ভালো।
+@n-weak hr self-knowledge any bn 90 দুর্বলতা
+q কাজের কোন দিকটা আপনার কাছে কঠিন লাগে?
+p সত্যিকারের অসুবিধা = কঠিন|সমস্যা|ধীরে|ভয়|পারি না|দেরি
+p কী করছেন = তাই|এখন|তালিকা|অনুশীলন|শিখ|জিজ্ঞাসা
+p আজকের অবস্থা = আগের চেয়ে|এখনও|ভালো|কমে
+f শেষ কবে এর জন্য সমস্যা হয়েছিল?
+t সত্যি কথা বলুন, তবে এমন কিছু যা এই চাকরিতে বাধা নয়।
+@n-customer behavioural service any bn 120 গ্রাহক
+q একজন অসন্তুষ্ট গ্রাহকের কথা বলুন। আপনি কী করেছিলেন?
+p কী ভুল হয়েছিল = দেরি|ভুল|নষ্ট|রাগ|অভিযোগ|কম
+p আগে শোনা = শুন|দুঃখিত|ক্ষমা|জিজ্ঞাসা
+p সমাধান = ফেরত|বদলে|পাঠা|সমাধান|সেদিনই|টাকা
+f এমনটা যাতে আবার না হয়, সেজন্য কী করেছেন?
+t অভিযোগ থেকে সমাধান পর্যন্ত কত সময় লেগেছিল, বলুন।
+@n-team behavioural teamwork any bn 120 দল
+q সহকর্মীর সঙ্গে মতের অমিল হয়েছিল, এমন একটা ঘটনা বলুন।
+p অন্যজনের মত = চেয়েছিল|মনে করত|তার মতে|বলেছিল|ভাবত
+p শান্তভাবে কথা = কথা বল|বসে|শুন|বুঝিয়ে
+p কী ঠিক হলো = ঠিক হলো|সিদ্ধান্ত|রাজি|দুজন|শেষে
+f এখন আপনারা একসঙ্গে কেমন কাজ করেন?
+t মানুষটাকে নিয়ে নয়, বিষয়টা নিয়ে বলুন।
+@n-time behavioural organisation any bn 120 সময়
+q একটা কাজ সময়মতো শেষ হওয়া নিয়ে সংশয় ছিল, এমন ঘটনা বলুন।
+p কী ঝুঁকি ছিল = সময়|দেরি|কম|শেষ তারিখ|বাকি
+p কোনটা আগে = আগে|প্রথমে|ভাগ|তালিকা|বাদ
+p অন্যদের জানানো = জানা|বল|ফোন|সাহায্য
+f পরের বার কোন কাজটা আগে করবেন?
+t বাকিটা শেষ করতে কী বাদ দিয়েছিলেন, সেটাও বলুন।
+@n-place language description any bn 90 বলা
+q আপনার প্রিয় একটা জায়গার কথা বলুন। সেখানে কী করেন, কেন ভালো লাগে?
+p কোথায় = পাশে|কাছে|গ্রাম|শহর|নদী|রাস্তা
+p কী করেন = যাই|বসি|পড়ি|হাঁটি|খাই|গল্প
+p কেন = কারণ|ভালো লাগে|শান্ত|আনন্দ|মন
+f আগের চেয়ে জায়গাটা কতটা বদলেছে?
+t একটা নির্দিষ্ট দিনের কথা বললে উত্তর জীবন্ত হয়।
+
+@q-http choice web junior en 0 http,web,backend,api
+q Which HTTP status fits a request for a record that does not exist?
+o 200 with an empty page
+o* 404
+o 500
+o 301
+e 404 says that nothing was found at this address. 500 would mean that the server itself failed.
+@q-unique choice databases junior en 0 sql,database
+q Two requests insert the same email address at the same moment. What prevents a double entry for certain?
+o A check with SELECT before the INSERT
+o* A unique constraint in the database
+o A button that is disabled after the click
+o A longer timeout
+e Both requests can pass the SELECT before either of them writes. Only the constraint is checked at the moment of writing.
+@q-left choice databases junior en 0 sql,database,data
+q Which join keeps customers without an order in the result?
+o INNER JOIN from customers to orders
+o* LEFT JOIN from customers to orders
+o CROSS JOIN
+o A join with WHERE orders.id > 0
+e LEFT JOIN keeps every row of the left table and fills the missing order with NULL. The WHERE in the last option would remove those rows again.
+@q-hash choice security junior en 0 security,web,backend
+q How should a website store passwords?
+o Encrypted, with the key in the same database
+o As a fast SHA-256 hash
+o* As a slow, salted password hash such as bcrypt or Argon2
+o In plain text on a separate server
+e Slow and salted hashes make guessing expensive. With encryption, whoever finds the key has every password.
+@q-big choice programming junior en 0 software,algorithms
+q You search a sorted list with one million entries by halving it. About how many steps are needed?
+o* 20
+o 1,000
+o 500,000
+o 1,000,000
+e Each step halves the rest. Two to the power of twenty is a little more than one million.
+@q-tcp choice systems junior en 0 network,linux,devops
+q What does DNS do?
+o It encrypts the connection
+o* It translates a name into an address
+o It distributes load between servers
+o It blocks unwanted traffic
+e DNS answers which IP address belongs to a name. Encryption is the task of TLS.
+@q-mean choice data any en 0 data,analysis,excel
+q Nine people earn 2,000 and one earns 100,000. Which value describes a typical salary best?
+o The mean
+o* The median
+o The maximum
+o The sum
+e The mean would be 11,800, which nobody earns. The median is 2,000.
+@q-cause choice data any en 0 data,analysis
+q Shops with more staff sell more. What can you conclude from this alone?
+o More staff cause more sales
+o More sales cause more staff
+o* The two go together, the cause is open
+o There is no connection
+e Large shops may simply have both. Only a test or more information shows a cause.
+@q-percent choice data any en 0 data,excel,sales,office,retail
+q A price rises by 20 percent and then falls by 20 percent. How does it compare with the start?
+o It is the same
+o* It is 4 percent lower
+o It is 4 percent higher
+o It is 20 percent lower
+e 100 becomes 120, and 20 percent of 120 is 24. That leaves 96.
+@q-abs choice office any en 0 excel,office,accounting
+q In a spreadsheet you copy =B2*$D$1 one row down. What does the new cell contain?
+o =B2*$D$1
+o* =B3*$D$1
+o =B3*$D$2
+o =C2*$D$1
+e The dollar signs hold column D and row 1. The reference B2 moves with the row.
+@q-debit choice accounting any en 0 accounting,bookkeeping,finance
+q A company pays a supplier's open invoice by bank transfer. What happens?
+o Expenses rise and the bank balance falls
+o* The debt to the supplier and the bank balance both fall
+o Profit falls
+o Only the bank balance changes
+e The expense was recorded when the invoice came in. Paying it reduces a liability and the bank account.
+@q-accrual choice accounting mid en 0 accounting,finance
+q The rent for January is paid in December. To which year does the expense belong?
+o The year of the payment
+o* The year of January
+o Half to each year
+o The company may choose freely
+e Under accrual accounting an expense belongs to the period it is for. In December it is a prepayment.
+@q-open choice service any en 0 customer-service,sales,retail,support
+q Which question tells you most about what a customer needs?
+o Do you like it?
+o Is that all?
+o* What will you use it for?
+o Would you like the large one?
+e An open question about the use brings out needs that a yes or no would hide.
+@q-sorry choice service any en 0 customer-service,support,call-center
+q A customer complains about a late delivery. What do you say first?
+o That is the fault of the carrier.
+o* I am sorry you had to wait. Let me see where your parcel is.
+o Please send us an email.
+o Everybody is waiting at the moment.
+e It accepts the problem and starts to solve it. Who is to blame does not help the customer.
+@q-phish choice security any en 0 office,security,administration
+q Your director asks by email for a quick transfer to a new account. What do you do?
+o Transfer it, because it is urgent
+o Answer the email and ask if it is real
+o* Call the director on the number you already know
+o Forward it to the whole team
+e The reply would go to the sender of the fake message. Use a second way that you know.
+@q-pass choice care any en 0 nursing,care,health
+q Before you give a medicine you are not sure that it is the right patient. What do you do?
+o Ask: are you Mrs Lee?
+o Rely on the bed number
+o* Ask for the full name and date of birth and compare them with the record
+o Ask the person in the next bed
+e A person who hears badly may say yes to any name. Two facts that the patient says are safer.
+@q-lift choice care any en 0 nursing,care,health
+q What protects your back when you help somebody to stand up?
+o Bending from the hips with straight legs
+o* Standing close with bent knees and one foot in front
+o Pulling at the arms
+o Holding your breath and lifting quickly
+e Being close and using the legs keeps the load small. Pulling at the arms can also injure the person.
+@q-quiet choice teaching any en 0 teaching,school,training
+q After a question to the class nobody answers. What helps first?
+o Answer it yourself at once
+o Ask the best student
+o* Wait a few seconds
+o Ask an easier question
+e People need time to think. A few seconds of silence bring more and longer answers.
+@q-temp choice hospitality any en 0 hospitality,restaurant,kitchen
+q Cooked rice is left over after lunch. What is right?
+o Leave it on the stove until the evening
+o* Cool it quickly and put it in the fridge
+o Put the hot pot into the fridge in one piece and leave it for a week
+o Heat it again and again
+e Bacteria grow fast in lukewarm rice. Small, flat portions cool quickly.
+@q-fewer choice language any en 0 english,language,office
+q Choose the correct sentence.
+o There were less customers than last week.
+o* There were fewer customers than last week.
+o There was fewer customers than last week.
+o There were lesser customers than last week.
+e Fewer is used for things that you can count. Less is used for an amount, such as less time.
+@q-perfect choice language any en 0 english,language
+q Choose the correct sentence for a job that you still have.
+o I work here since 2022.
+o I worked here since 2022.
+o* I have worked here since 2022.
+o I am working here since 2022.
+e Something that began in the past and goes on now needs the present perfect together with since.
+@q-polite choice language any en 0 english,language,office
+q Which request sounds most polite in an email?
+o Send me the file today.
+o I need the file.
+o* Could you please send me the file today?
+o Why did you not send the file?
+e Could you please turns an order into a request and keeps the time clear.
+@q-ab choice sales mid en 0 sales,marketing,data
+q Version A of a page had 3 sales from 40 visits, version B 5 from 40. What follows?
+o B is clearly better
+o A is clearly better
+o* The numbers are too small to decide
+o Both are the same
+e Two sales more can be chance. Collect more visits before you decide.
+@q-scope choice management any en 0 management,project-management
+q A client asks for one small extra in the middle of a project. What is the best first step?
+o Do it quietly
+o Refuse
+o* Say what it costs in time and money and let the client decide
+o Ask a colleague to do it at the weekend
+e Small extras add up. With the price next to it the client can choose, and the plan stays true.
+
+@c-goloop code programming junior en 0 go,golang,software
+q What does this Go program print?
+c nums := []int{1, 2, 3}
+c total := 0
+c for i := range nums {
+c     total += i
+c }
+c fmt.Println(total)
+o 6
+o* 3
+o 0
+o It does not compile
+e With one variable, range gives the index: 0 + 1 + 2 = 3. For the values you need for _, n := range nums.
+@c-goslice code programming mid en 0 go,golang,software
+q What does this Go program print?
+c a := []int{1, 2, 3, 4}
+c b := a[:2]
+c b = append(b, 9)
+c fmt.Println(a[2])
+o 3
+o* 9
+o 2
+o It panics
+e The slice b shares its memory with a and still has room, so append overwrites a[2].
+@c-pydef code programming mid en 0 python,software
+q What does the second call return?
+c def add(x, items=[]):
+c     items.append(x)
+c     return items
+c
+c add(1)
+c add(2)
+o [2]
+o* [1, 2]
+o [1]
+o An error
+e The default list is created once, when the function is defined, and both calls share it.
+@c-pyslice code programming junior en 0 python,data
+q What does this Python line give?
+c "interview"[0:5]
+o* inter
+o interv
+o nterv
+o view
+e The end of a slice is not included, so you get five characters.
+@c-jseq code programming junior en 0 javascript,typescript,frontend,react
+q What does this JavaScript print?
+c console.log("5" + 3, "5" - 3);
+o 8 2
+o* 53 2
+o 53 NaN
+o 8 NaN
+e Plus joins when one side is text. Minus has no text form, so "5" becomes a number.
+@c-jsasync code programming mid en 0 javascript,typescript,frontend
+q In which order are the letters printed?
+c console.log("a");
+c setTimeout(() => console.log("b"), 0);
+c Promise.resolve().then(() => console.log("c"));
+c console.log("d");
+o a b c d
+o* a d c b
+o a d b c
+o a c d b
+e The current code runs first, then promise callbacks, and timers after that, even with 0 milliseconds.
+@c-sqlnull code databases mid en 0 sql,database,data
+q The column city is empty (NULL) for some people. Which of them does this query return?
+c SELECT name FROM people
+c WHERE city <> 'Rome';
+o Everybody who is not in Rome, also those without a city
+o* Only people with a city that is not Rome
+o Only people without a city
+o Nobody
+e A comparison with NULL is neither true nor false, so these rows are left out. Add OR city IS NULL.
+@c-sqlcount code databases junior en 0 sql,database,data
+q orders has 10 rows, and paid_at is NULL in 4 of them. What does the query return?
+c SELECT COUNT(paid_at) FROM orders;
+o 10
+o* 6
+o 4
+o NULL
+e COUNT of a column leaves out NULL. COUNT(*) would give 10.
+@c-css code web junior en 0 css,html,frontend,design
+q How wide is the box on the screen?
+c .box {
+c   box-sizing: border-box;
+c   width: 200px;
+c   padding: 20px;
+c   border: 5px solid;
+c }
+o* 200px
+o 240px
+o 250px
+o 225px
+e With border-box the width includes padding and border.
+@c-bash code systems junior en 0 linux,devops,server
+q What does this command show?
+c grep -c "error" app.log
+o Every line with the word error
+o* The number of lines that contain error
+o The first line with error
+o The lines without error
+e -c counts matching lines. A line with two hits counts once.
+@c-float code programming junior en 0 software,python,javascript,go,accounting
+q Why is this comparison false in most languages?
+c 0.1 + 0.2 == 0.3
+o Addition is not allowed for fractions
+o* Binary numbers cannot store 0.1 exactly
+o The comparison needs three equal signs
+o The order of the numbers is wrong
+e Amounts of money should be stored as whole cents for this reason.
+@c-off code programming junior en 0 software,javascript,java
+q The loop should print all three names. What is wrong?
+c const names = ["Ana", "Bo", "Cy"];
+c for (let i = 1; i <= names.length; i++) {
+c   console.log(names[i]);
+c }
+o Nothing is wrong
+o* It skips Ana and prints undefined at the end
+o It prints only two names and stops
+o It never ends
+e The first index is 0 and the last one is length minus 1: let i = 0; i < names.length.
